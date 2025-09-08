@@ -1,0 +1,1 @@
+print("JISKI LATHI USKI BHAIS")
